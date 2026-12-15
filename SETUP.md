@@ -1,6 +1,6 @@
 # J.A.R.V.I.S. AI — Setup & Installation Guide
 
-Welcome to **J.A.R.V.I.S.** (Just A Rather Very Intelligent System), a modular Python desktop AI assistant with voice interaction, screen reading, document editing (PDF, Word, Excel, PowerPoint), browser automation, local Ollama (Qwen) offline fallback, and an optional Telegram remote gateway.
+Welcome to **J.A.R.V.I.S.** (Just A Rather Very Intelligent System), a modular Python desktop AI assistant with voice interaction, screen reading, document editing (PDF, Word, Excel, PowerPoint), browser automation, local Ollama offline fallback, and an optional Telegram remote gateway.
 
 ---
 
@@ -64,12 +64,12 @@ You can set up your own API key in **either** of two ways:
    python main.py
    ```
    *(Or run the single-file bundle: `python jarvis_compiled.py`)*
-2. Click the **⚙️ Settings** button in the top bar.
-3. Paste **your own Google Gemini API key** (`AIza...`) into the **Gemini API Key** field.
+2. Click the  Settings button in the top bar.
+3. Paste your own Google Gemini API key (`AIza...`) into the **Gemini API Key** field.
    - *(Or, to run 100% offline with no API key, choose `qwen3.5:2b (Local Ollama / No API Key)` from the model dropdown while Ollama is running.)*
-4. Click **💾 Save & Connect**. J.A.R.V.I.S. will automatically create `config.json` locally on your machine.
+4. Click  Save & Connect. J.A.R.V.I.S. will automatically create `config.json` locally on your machine.
 
-### Option B: Manually via `config.json`
+ Option B: Manually via `config.json`
 1. Copy `config.example.json` to `config.json`:
    ```powershell
    Copy-Item config.example.json config.json
@@ -85,17 +85,17 @@ You can set up your own API key in **either** of two ways:
      "telegram_allowed_user_ids": []
    }
    ```
-   > ⚠️ **Never commit `config.json` to GitHub!** It is already listed in `.gitignore` so your personal API keys stay private.
+   > Never commit `config.json` to GitHub! It is already listed in `.gitignore` so your personal API keys stay private.
 
 ---
 
-## 4. Optional: Enable Telegram Remote Gateway
+ 4. Optional: Enable Telegram Remote Gateway
 
 To control J.A.R.V.I.S. remotely from Telegram:
-1. Message **@BotFather** on Telegram and run `/newbot` to get your **Bot Token**.
-2. Message **@userinfobot** on Telegram to get your numeric **User ID**.
-3. Open **⚙️ Settings** in J.A.R.V.I.S. (or edit `config.json`) and enter both the **Telegram Bot Token** and your **Allowed Telegram User ID**.
-4. Click **💾 Save & Connect**. Only your authorized User ID(s) can interact with your bot.
+1. Message @BotFatheron Telegram and run `/newbot` to get your Bot Token.
+2. Message @userinfobot on Telegram to get your numeric User ID*.
+3. Open  Settings in J.A.R.V.I.S. (or edit `config.json`) and enter both the Telegram Bot Token and your Allowed Telegram User ID.
+4. Click  Save & Connect. Only your authorized User ID(s) can interact with your bot.
 
 ---
 
