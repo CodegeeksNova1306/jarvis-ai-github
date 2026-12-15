@@ -1,0 +1,27 @@
+# Secrets & Local Config
+config.json
+Openrouter-API.txt
+*.key
+.env
+
+# Personal Data, Logs & Profiles
+memory.json
+safety_audit_log.jsonl
+office_audit_log.json
+browser_profile/
+whatsapp_profile/
+whatsapp_qr.png
+workspace/
+notebooks/
+custom_skills/__pycache__/
+
+# Python & Build Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+build/
+dist/
+.mpl/
+*.egg-info/
